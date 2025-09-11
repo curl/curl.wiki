@@ -102,12 +102,12 @@ The OpenSSL-QUIC is **much** slower than the competition (ngtcp2 for example), u
 
 # build times from source
 
-- aws-lc: 41s
-- boringssl: 1m8s                        
-- libressl: 27s
-- openssl: 2m25s                         
-- quiche + boringssl: 1m9s               
-- quictls: 1m46s
+- AWS-LC: 41s
+- BoringSSL: 1m8s                        
+- LibreSSL: 27s
+- OpenSSL: 2m25s                         
+- quiche + BoringSSL: 1m9s               
+- QuicTLS: 1m46s
 
 As seen with lib-only (if possible) builds on a GHA ubuntu-24.04,
 via https://github.com/curl/curl/commit/0455d8772a1af20ce63c46c5738582aa9b1b8441
