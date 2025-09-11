@@ -99,3 +99,15 @@ API.
 The OpenSSL-QUIC is **much** slower than the competition (ngtcp2 for example), uses **a lot** more memory and has quite an inefficient API. For these reasons, curl still considers the OpenSSL-QUIC backend *experimental*.
 
 ![HTTP_3 for scania,js(2)](https://github.com/user-attachments/assets/6b6bd518-8c06-456a-9776-a43f73796b7e)
+
+# build times from source
+
+- aws-lc: 41s
+- boringssl: 1m8s                        
+- libressl: 27s
+- openssl: 2m25s                         
+- quiche + boringssl: 1m9s               
+- quictls: 1m46s
+
+As seen with lib-only (if possible) builds on a GHA ubuntu-24.04,
+via https://github.com/curl/curl/commit/0455d8772a1af20ce63c46c5738582aa9b1b8441
