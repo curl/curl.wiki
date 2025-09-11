@@ -109,5 +109,5 @@ The OpenSSL-QUIC is **much** slower than the competition (ngtcp2 for example), u
 - quiche + BoringSSL: 1m9s               
 - QuicTLS: 1m46s
 
-As seen with lib-only (if possible) builds on a GHA ubuntu-24.04,
+As seen with lib-only (if possible) builds on GHA ubuntu-24.04,
 via https://github.com/curl/curl/commit/0455d8772a1af20ce63c46c5738582aa9b1b8441
