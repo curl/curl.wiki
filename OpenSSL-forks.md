@@ -100,7 +100,7 @@ The OpenSSL-QUIC is **much** slower than the competition (ngtcp2 for example), u
 
 ![HTTP_3 for scania,js(2)](https://github.com/user-attachments/assets/6b6bd518-8c06-456a-9776-a43f73796b7e)
 
-# build times from source
+# build times from source compared
 
 - AWS-LC: 41s
 - BoringSSL: 1m8s                        
