@@ -102,7 +102,7 @@ The OpenSSL-QUIC is **much** slower than the competition (ngtcp2 for example), u
 
 # Build times from source compared
 
-Name               | Version      | Time  |
+Fork               | Version      | Time  |
 :----------------- | :----------- | ----: |
 AWS-LC             | 1.60.0       |   41s |
 BoringSSL          | 0.20250818.0 |  1m8s |
