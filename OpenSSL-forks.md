@@ -107,10 +107,9 @@ Fork               | Version      | Time  |
 AWS-LC             | 1.60.0       |   41s |
 BoringSSL          | 0.20250818.0 |  1m8s |
 LibreSSL           | 4.1.0        |   27s |
-OpenSSL            | 3.6.0        |  2m9s |
+OpenSSL            | 3.5.2        | 2m25s |
 quiche + BoringSSL | 0.24.6       |  1m9s |
 QuicTLS            | 3.3.0        | 1m46s |
 
 As seen with lib-only (where supported) builds on GHA ubuntu-24.04,
 via https://github.com/curl/curl/commit/0455d8772a1af20ce63c46c5738582aa9b1b8441
-and https://github.com/curl/curl/actions/runs/18245226469/job/51952272786
