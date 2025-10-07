@@ -114,3 +114,7 @@ QuicTLS            | 3.3.0        | 1m46s |
 
 As seen with lib-only (where supported) builds on GHA ubuntu-24.04,
 via https://github.com/curl/curl/commit/0455d8772a1af20ce63c46c5738582aa9b1b8441
+
+# Family tree
+
+![OpenSSL-fork-family-tree1](https://github.com/user-attachments/assets/7e77d3d6-5fcb-4dfc-be40-fe59c5444fc0)
