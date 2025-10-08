@@ -111,6 +111,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 |floriantinney.de|https://dns.floriantinney.de/dns-query|:heavy_check_mark:|Use AdGuard browsing security web service, support DoT
 |[FLY_MC](https://flymc.cc/2022/03/%E5%A4%8F%E7%A5%88%E4%BA%91%E5%85%AC%E5%85%B1dns-public-dns%E6%9C%8D%E5%8A%A1%E6%9B%B4%E6%96%B0%E4%B8%8A%E7%BA%BF/)|https://dns.flymc.cc/dns-query|:heavy_check_mark:|Block ads, use Cloudflare upstream
 | [Foundation for Applied Privacy](https://applied-privacy.net/services/dns/) | https://doh.applied-privacy.net/query | :heavy_check_mark:| No query/IP logging, no filtering, QNAME minimization, no EDNS client subnet, TLS 1.3, DNSSEC, RFC7706, RFC8198, DoT
+| [Foxyfy DNS](https://foxyfy.net/) | Germany (Generic): https://dns.foxyfy.net/dns-query<br> Germany (Center): https://de-d2.foxyfy.net/dns-query<br> Germany (South): https://de-f1.foxyfy.net/dns-query<br> Romania: https://ro-bu.foxyfy.net/dns-query<br> Spain: https://es-ma.foxyfy.net/dns-query<br> US East (NY): https://us-ny.foxyfy.net/dns-query<br> US West (SJ): https://us-sj.foxyfy.net/dns-query<br> Japan: https://jp-to.foxyfy.net/dns-query | :heavy_check_mark: | Multi-region public DoH service. |
 |[Froth.zone](https://dns.froth.zone/resolver/)|https://dns.froth.zone/dns-query|:heavy_check_mark:|OpenNIC, support DoT & DoQ
 |[FutaDNS](https://site.futa.gg/)|https://doh.futa.gg/dns-query|:heavy_check_mark:|Block ads, support DoT through `dot.futa.gg`
 | **G**
