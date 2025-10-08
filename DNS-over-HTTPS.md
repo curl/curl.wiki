@@ -122,6 +122,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 |[Gottlieb Freitag](https://glf.wtf)|https://dns.glf.wtf/dns-query|:heavy_check_mark:|Block ads, support DoT
 |[Guardio](https://guard.io/)|https://dns.guard.io/dns-query|:heavy_check_mark:|
 | **H**
+|[Hafnova](https://www.hafnova.com/)|https://secure.hafnova.com/dns-query|:heavy_check_mark:|
 |[Hakase](https://haka.se)|https://dns.haka.se/dns-query|:heavy_check_mark:|Block ads
 |[Hoody](https://hoody.com)|https://dns.hoody.com/dns-query|:heavy_check_mark:|Use Cloudflare upstream, support DoT
 | Huque | https://doth.huque.com/dns-query | :heavy_check_mark: | Support DoT
