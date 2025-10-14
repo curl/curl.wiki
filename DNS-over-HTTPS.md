@@ -6,7 +6,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 
 [RFC 8484 - DNS Queries over HTTPS (DoH)](https://tools.ietf.org/html/rfc8484)
 
-# Publicly available serversdns
+# Publicly available servers
 
 | Who runs it | Base URL | Working*| Comment** |
 |-------------|----------|---------|---------|
