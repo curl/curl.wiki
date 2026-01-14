@@ -77,6 +77,7 @@ This is a fork initially done by OpenBSD developers.
 - performance problems in OpenSSL 3 [[link]](https://www.haproxy.com/blog/state-of-ssl-stacks) [[link]](https://www.memorysafety.org/blog/rustls-server-perf/)
 - large footprint [[link]](https://github.com/curl/curl-for-win/commit/c90c3c1ea5b9ddeed8b0f87afe2aff6dee0adb35)
 - uses non-standard build system
+- source code readability issues, API complexity [[talk]](https://youtu.be/RUIguklWwx0) [[article]](https://cryptography.io/en/latest/statements/state-of-openssl/)
 - contributing: complicated, also requires [CLA](https://openssl-library.org/policies/cla/)
 
 ## QuicTLS
