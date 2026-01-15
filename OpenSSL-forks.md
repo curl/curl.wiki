@@ -74,7 +74,7 @@ This is a fork initially done by OpenBSD developers.
 - offers the "new" QUIC API
 - lacks support for ECH [[link]](https://github.com/openssl/openssl/pull/22938)
 - Windows vulnerability with configuration [[link]](https://github.com/openssl/openssl/issues/24528)
-- performance problems in OpenSSL 3 [[link]](https://www.haproxy.com/blog/state-of-ssl-stacks) [[link]](https://www.memorysafety.org/blog/rustls-server-perf/)
+- performance problems in OpenSSL 3 [[link]](https://www.haproxy.com/blog/state-of-ssl-stacks) [[link]](https://www.memorysafety.org/blog/rustls-server-perf/) [[link]](https://github.com/openssl/openssl/issues/19612)
 - large footprint [[link]](https://github.com/curl/curl-for-win/commit/c90c3c1ea5b9ddeed8b0f87afe2aff6dee0adb35)
 - uses non-standard build system
 - source code readability issues, API complexity [[talk]](https://youtu.be/RUIguklWwx0) [[article]](https://cryptography.io/en/latest/statements/state-of-openssl/)
