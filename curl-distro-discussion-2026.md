@@ -6,6 +6,10 @@ A video meeting/discussion/event talking curl and distro related topics.
 
 To make curl better in distros. To make distros do better curl. To improve curl.
 
+## Discuss
+
+On the [curl-distros mailing list](https://lists.haxx.se/listinfo/curl-distros)
+
 ## Invited
 
 Everyone!
