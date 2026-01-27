@@ -19,3 +19,18 @@ TBD
 ([last year](https://github.com/curl/curl/wiki/curl-distro-discussion-2025))
 
 Feel free to add topics or questions you want to ask, bring up or otherwise discuss.
+
+|Topic|Description|
+|------|------|
+|Welcome | Join, take it easy, let's do this |
+|Introductions| Who we are |
+|Status| Updates about where we are in the project, and a poll of how distros feel about the state of curl in their ends |
+|Upstream| Are there problems detected in the distros we should take care of better upstream? What can the curl project do to help distributors more? Build system, third party libraries, documentation, tests, API/ABI etc.
+|Patches| Can the curl project do anything to help unload distributors from some of their locally maintained patches? |
+|Security/advisories| Can the curl project do anything to better streamline the work when we release security advisories for new releases? |
+|Testing | Can we improve the testing situation upstream/downstream? |
+|HTTP/3 | OpenSSL-QUIC is gone, does it matter? |
+|trurl| status |
+|wcurl| status |
+|pending DEPRECATE items | coming changes |
+|curl up 2026 | everyone is welcome |
