@@ -14,6 +14,10 @@ On the [curl-distros mailing list](https://lists.haxx.se/listinfo/curl-distros)
 
 Everyone!
 
+### Plans to join
+
+- `Achill Gilgenast <achill@achill.org>`, Alpine Linux developer & maintainer of the curl-package
+
 ## When
 
 March 26 2026 at 17:00 UTC ([local time](https://www.timeanddate.com/worldclock/fixedtime.html?msg=curl+distro+discussion+2026&iso=20260326T18&p1=239&ah=2))
