@@ -17,6 +17,7 @@ Everyone!
 ### Plans to join
 
 - `Achill Gilgenast <achill@achill.org>`, Alpine Linux developer & maintainer of the curl-package
+- `Christian Heusel <gromit@archlinux.org>`, Arch Linux Package Maintainer
 
 ## When
 
