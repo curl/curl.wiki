@@ -16,7 +16,8 @@ Everyone!
 
 ## When
 
-TBD
+March 26 2026 at 17:00 UTC ([local time](https://www.timeanddate.com/worldclock/fixedtime.html?msg=curl+distro+discussion+2026&iso=20260326T18&p1=239&ah=2))
+
 
 ## Agenda
 
