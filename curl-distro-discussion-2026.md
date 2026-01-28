@@ -16,12 +16,13 @@ Everyone!
 
 ### Plans to join
 
+- Daniel Stenberg, curl developer
 - `Achill Gilgenast <achill@achill.org>`, Alpine Linux developer & maintainer of the curl-package
 - `Christian Heusel <gromit@archlinux.org>`, Arch Linux Package Maintainer
 - `Kevin Daudt <kdaudt@alpinelinux.org>`, Alpine Linux developer
 - `John Chittum <john.chittum@canonical.com>`, Canonical Engineering Manager, Ubuntu Developer
 - `Ural Tunaboyu <ural.tunaboyu@canonical.com>`, Ubuntu Packager
-- Daniel Stenberg, curl developer
+- `Dan Fandrich @dfandrich`, curl developer, Mageia developer & curl package maintainer
 
 ## When
 
