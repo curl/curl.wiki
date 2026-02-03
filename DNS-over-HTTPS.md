@@ -91,6 +91,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 | **E**
 |[Elemental Software](https://elemental.software)|https://dns.elemental.software/dns-query|:heavy_check_mark:|Support DoT
 |[ELIV DNS](https://dns.eliv.kr)|https://dns.eliv.kr/dns-query|:heavy_check_mark:|Block ads, use Cloudflare upstream, Fast Cloudflare (priority IP) connection, support DoT
+|[envs.net](https://help.envs.net/#public_dns-server)|https://help.envs.net/#public_dns-server|:heavy_check_mark:|
 | **F**
 |faked.org|https://dns.faked.org/dns-query|:heavy_check_mark:|Block ads, support DoT & DoQ
 |familiamv.net|https://dnsvps.familiamv.net/dns-query|:heavy_check_mark:|Adblocking, use Cloudflare upstream, support DoT
