@@ -48,4 +48,4 @@ Feel free to add topics or questions you want to ask, bring up or otherwise disc
 |trurl| status |
 |wcurl| status |
 |pending DEPRECATE items | RTMP, old c-ares, old cmake |
-|curl up 2026 | everyone is welcome |
+|curl up 2026 | [everyone is welcome](https://github.com/curl/curl-up/wiki/2026) |
