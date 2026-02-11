@@ -47,5 +47,5 @@ Feel free to add topics or questions you want to ask, bring up or otherwise disc
 |HTTP/3 | OpenSSL-QUIC is gone, does it matter? |
 |trurl| status |
 |wcurl| status |
-|pending DEPRECATE items | coming changes |
+|pending DEPRECATE items | RTMP, old c-ares, old cmake |
 |curl up 2026 | everyone is welcome |
