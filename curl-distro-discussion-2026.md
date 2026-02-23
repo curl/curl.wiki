@@ -46,6 +46,7 @@ Feel free to add topics or questions you want to ask, bring up or otherwise disc
 |Security/advisories| Can the curl project do anything to better streamline the work when we release security advisories for new releases? |
 |Testing | Can we improve the testing situation upstream/downstream? |
 |HTTP/3 | OpenSSL-QUIC is gone, does it matter? |
+|NTLM | goes opt-in |
 |trurl| status |
 |wcurl| status |
 |pending DEPRECATE items | RTMP, old c-ares, old cmake |
