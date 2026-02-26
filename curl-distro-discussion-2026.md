@@ -21,9 +21,10 @@ Everyone!
 - `Christian Heusel <gromit@archlinux.org>`, Arch Linux Package Maintainer
 - `Kevin Daudt <kdaudt@alpinelinux.org>`, Alpine Linux developer
 - `John Chittum <john.chittum@canonical.com>`, Canonical Engineering Manager, Ubuntu Developer
-- `Ural Tunaboyu <ural.tunaboyu@canonical.com>`, Ubuntu Packager
+- `Ural Tunaboyu <ural.tunaboyu@canonical.com>`, Ubuntu Packager`
 - `Dan Fandrich @dfandrich`, curl developer, Mageia developer & curl package maintainer
 - `Samuel Henrique <samueloph@debian.org>`, Debian Developer & co-maintainer of the curl-package
+- `James Fuller <jfuller@redhat.com>`, Red Hat
 
 ## When
 
