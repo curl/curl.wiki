@@ -45,7 +45,7 @@ Feel free to add topics or questions you want to ask, bring up or otherwise disc
 |Upstream| Are there problems detected in the distros we should take care of better upstream? What can the curl project do to help distributors more? Build system, third party libraries, documentation, tests, API/ABI etc.
 |Patches| Can the curl project do anything to help unload distributors from some of their locally maintained patches? |
 |Security/advisories| Can the curl project do anything to better streamline the work when we release security advisories for new releases? |
-|Testing | Can we improve the testing situation upstream/downstream? |
+|Testing | Can we improve the testing situation upstream/downstream? Anyone verifies the reproducibility of the tarballs? |
 |HTTP/3 | OpenSSL-QUIC is gone, does it matter? |
 |NTLM | goes opt-in |
 |trurl| status |
