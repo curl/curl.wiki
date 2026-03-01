@@ -25,6 +25,7 @@ Everyone!
 - `Dan Fandrich @dfandrich`, curl developer, Mageia developer & curl package maintainer
 - `Samuel Henrique <samueloph@debian.org>`, Debian Developer & co-maintainer of the curl-package
 - `James Fuller <jfuller@redhat.com>`, Red Hat
+- `Carlos Henrique Lima Melara (charles) <charles@debian.org>`, Debian Developer & co-maintainer of the curl-package
 
 ## When
 
