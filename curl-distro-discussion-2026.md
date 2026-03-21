@@ -25,6 +25,7 @@ Everyone!
 - `Samuel Henrique <samueloph@debian.org>`, Debian Developer & co-maintainer of the curl-package
 - `James Fuller <jfuller@redhat.com>`, Red Hat
 - `Carlos Henrique Lima Melara (charles) <charles@debian.org>`, Debian Developer & co-maintainer of the curl-package
+- `Matt Jolly <kangie@gentoo.org>`, Gentoo Developer, maintainer of net-misc/curl
 
 ## When
 
