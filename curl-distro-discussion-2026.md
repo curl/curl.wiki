@@ -12,7 +12,7 @@ On the [curl-distros mailing list](https://lists.haxx.se/listinfo/curl-distros)
 
 ## Meeting link
 
-[google meet](https://meet.google.com/osn-dwnq-rqs)
+we will use a new one next year!
 
 ## Invited
 
