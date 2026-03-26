@@ -31,6 +31,7 @@ Everyone!
 - `Carlos Henrique Lima Melara (charles) <charles@debian.org>`, Debian Developer & co-maintainer of the curl-package
 - `Matt Jolly <kangie@gentoo.org>`, Gentoo Developer, maintainer of net-misc/curl
 - Viktor Szakats, curl & curl-for-win contributor
+- Stefan Eissing, curl developer
 
 ## When
 
