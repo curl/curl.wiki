@@ -10,6 +10,10 @@ To make curl better in distros. To make distros do better curl. To improve curl.
 
 On the [curl-distros mailing list](https://lists.haxx.se/listinfo/curl-distros)
 
+## Meeting link
+
+[google meet](https://meet.google.com/osn-dwnq-rqs)
+
 ## Invited
 
 Everyone!
