@@ -193,6 +193,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 | **S**
 | [SafeServe](https://www.namecheap.com/dns/free-public-dns/) | https://safeservedns.com/dns-query | :heavy_check_mark: | Operated by Namecheap, support DoT
 |[Sheggi](https://sheggi.ch/)|https://dns.sheggi.ch/dns-query|:heavy_check_mark:|Porn blocking, use Cloudflare upstream with malware and family filtering, support DoT
+| [Shit Blocker](https://shitblocker.com) | https://shitblocker.com/dns-query | :heavy_check_mark: | Independent recursive resolver. Block ads, malware, tracking and fakenews (Hagezi Light/TIF, StevenBlack, SomeoneWhoCares), also support DoT. Buenos Aires, AR.
 |shoupperuser.com|https://adguard.shoupperuser.com/dns-query|:heavy_check_mark:|Ad & porn blocking, use AdGuard browsing security and parental control web service, support DoT
 |silen.org|https://dns.silen.org/dns-query|:heavy_check_mark:|Block ads
 |skrep.eu|https://dns.skrep.eu/dns-query|:heavy_check_mark:|OpenNIC, block ads, support DoT & DoQ
