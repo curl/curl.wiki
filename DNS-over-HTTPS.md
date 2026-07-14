@@ -93,7 +93,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 |fidelius.top|https://fidelius.top/dns-query|:heavy_check_mark:|
 |floriantinney.de|https://dns.floriantinney.de/dns-query|:heavy_check_mark:|Use AdGuard browsing security web service, support DoT
 | [Foundation for Applied Privacy](https://applied-privacy.net/services/dns/) | https://doh.applied-privacy.net/query | :heavy_check_mark:| No query/IP logging, no filtering, QNAME minimization, no EDNS client subnet, TLS 1.3, DNSSEC, RFC7706, RFC8198, DoT
-| [Foxyfy DNS](https://foxyfy.net/) | Germany (South): https://de-f1.foxyfy.net/dns-query<br> Spain: https://es-ma.foxyfy.net/dns-query| :heavy_check_mark: | Multi-region public DoH service. |
+| [Foxyfy DNS](https://foxyfy.net/) | Spain: https://es-ma.foxyfy.net/dns-query| :heavy_check_mark: | Public DoH service. |
 |[FurrIX vIX](https://furrix.zone/?page=NSS)|https://dns.furrix.zone/dns-query|:heavy_check_mark:|OpenNIC compatible with support for DoT and DoH. Small community project providing two name servers over IPv4/IPv6. Hosted in Kansas City, MO, US. Used to be operated by Marbled Fennec Networks. |
 |[FutaDNS](https://site.futa.gg/)|https://doh.futa.gg/dns-query|:heavy_check_mark:|Block ads, support DoT through `dot.futa.gg`
 | **G**
