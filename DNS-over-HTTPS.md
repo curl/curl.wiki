@@ -181,7 +181,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 | [SafeServe](https://www.namecheap.com/dns/free-public-dns/) | https://safeservedns.com/dns-query | :heavy_check_mark: | Operated by Namecheap, support DoT
 |shoupperuser.com|https://adguard.shoupperuser.com/dns-query|:heavy_check_mark:|Ad & porn blocking, use AdGuard browsing security and parental control web service, support DoT
 |silen.org|https://dns.silen.org/dns-query|:heavy_check_mark:|Block ads
-|simplylinux.ch|https://dns.simplylinux.ch/dns-query|:heavy_check_mark:|Using AdGuard Home, so no `application/dns-json`; support DoT & DoQ
+|simplylinux.ch|https://dns.simplylinux.ch/dns-query|:heavy_check_mark:|support DoT & DoQ
 |skrep.eu|https://dns.skrep.eu/dns-query|:heavy_check_mark:|OpenNIC, block ads, support DoT & DoQ
 | Slinkyman.net | https://dns.slinkyman.net/dns-query | :heavy_check_mark: | Adblocking, use Cloudflare upstream, support DoT
 |[SmartGuard](https://www.smartguard.io/en#server)|https://dns.smartguard.io/dns-query|:heavy_check_mark:|Customizable policy and filtering, support DoT
