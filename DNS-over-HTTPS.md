@@ -75,6 +75,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 |[duröhre.de](https://xn--durhre-yxa.de)|https://xn--durhre-yxa.de/dns-query|:heavy_check_mark:|
 |d94.xyz|https://dns.d94.xyz/dns-query|:heavy_check_mark:|Block ads, use Cloudflare upstream, support DoT
 | **E**
+|[Easy HNS](https://easyhns.com/)|https://dns.easyhns.com/dns-query|:heavy_check_mark:|Support DoT, also resolve Handshake domains
 |[Elemental Software](https://elemental.software)|https://dns.elemental.software/dns-query|:heavy_check_mark:|Support DoT
 |[envs.net](https://help.envs.net/#public_dns-server)|https://dns.envs.net/dns-query|:heavy_check_mark:|
 | **F**
