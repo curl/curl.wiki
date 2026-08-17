@@ -7,7 +7,7 @@ curl supports the following OpenSSL variants:
 <!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!---->
 Fork | Maintained By | Description | QUIC API | ECH Support | Release Model
 -- | -- | -- | -- | -- | --
-OpenSSL | OpenSSL Project | The official, most widely used TLS library. | New + Original | No | Yes, regular
+OpenSSL | OpenSSL Project | The official, most widely used TLS library. | New + Original (3.5+) | Yes 4.0+ | Yes, regular
 BoringSSL | Google | A streamlined fork for Google's needs; not for general use. | Original | Yes | No releases
 AWS-LC | Amazon | A fork of BoringSSL with stable releases and long-term support. | Original | Yes | Yes, regular
 QuicTLS | Akamai/Microsoft | A minimal fork of OpenSSL focused on providing the original QUIC API. | Original | Not yet | Planned
