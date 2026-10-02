@@ -103,6 +103,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 |[Hakase](https://haka.se)|https://dns.haka.se/dns-query|:heavy_check_mark:|Block ads
 |[HNS DoH](https://welcome.hnsdoh.com/)|https://hnsdoh.com/dns-query| :heavy_check_mark: | Support DoT, also resolve Handshake domain
 |[Hostux.net](https://dns.hostux.net) |  Uncensored DNS: https://dns.hostux.net/dns-query <br> Adblocking DNS: https://dns.hostux.net/ads | :heavy_check_mark: <br> :heavy_check_mark: |DNSSEC, no EDNS Client-Subnet, not logging queries' content, hosted in Luxembourg.
+| [HQDNS](https://hqdns.sarl) | https://dns.hqdns.sarl/dns-query | :heavy_check_mark: | Independent public DNS resolver with filtering for ads, trackers, malware and phishing. Personal, non-commercial project. HQDNS does not retain DNS query logs and performs its own recursive DNS resolution (operator-confirmed). Also supports DoT at dns.hqdns.sarl, IPv4 185.215.166.168 and IPv6 2a02:c207:2355:6761::1. Tested on 2026-10-02. |
 | Huque | https://doth.huque.com/dns-query | :heavy_check_mark: | Support DoT
 | **I**
 |imperio.top|https://imperio.top/dns-query|:heavy_check_mark:|
