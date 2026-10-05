@@ -2,8 +2,6 @@
 
 DoH queries resolve over HTTPS for privacy, performance, and security. DoH also makes it easier to use a name server of your choice instead of the one configured for your system.
 
-
-- [List of DNSCrypt/DOH Resolvers](https://github.com/DNSCrypt/dnscrypt-resolvers)
 - [RFC 8484 - DNS Queries over HTTPS (DoH)](https://tools.ietf.org/html/rfc8484)
 
 
