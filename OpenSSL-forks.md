@@ -31,9 +31,9 @@ does.
 - supports ECH
 - requires a C++ library
 - has `SSL_CTX_set_default_read_buffer_len()` but unreliable. Reported [fixed](https://github.com/aws/aws-lc/issues/2650#issuecomment-3294224049) in 1.61.0. [[link]](https://github.com/aws/aws-lc/issues/2650) [[link]](https://github.com/curl/curl/pull/18434)
-- requires MSVC for native Windows threading [[link]](https://github.com/aws/aws-lc/blob/6d2eb62ba375ebba7ab20ab277332f5bff9e13f0/crypto/thread_win.c#L194-L210)
+- requires MSVC for native Windows threading. Seems [fixed](https://github.com/aws/aws-lc/blob/51cbeccf8ea55db59a5e53f405e17a5468d9f62b/crypto/thread_win.c#L207-L218) in 5.6.0. [[link]](https://github.com/aws/aws-lc/pull/3405) [[link]](https://github.com/aws/aws-lc/commit/8cca33b97eb64be944a3d90406230676e8a7b931)
 - symbol hiding issues
-- ~~requires Windows 7 minimum with mingw-w64~~ [[link]](https://github.com/aws/aws-lc/blob/6d2eb62ba375ebba7ab20ab277332f5bff9e13f0/CMakeLists.txt#L510) (by 5.0.0 this is no longer enforced for clang, and <Win7 support got unlocked for mingw-w64 in source [[link]](https://github.com/aws/aws-lc/pull/2668) [[link]](https://github.com/aws/aws-lc/pull/3239)). Seems [fixed](https://github.com/aws/aws-lc/blob/51cbeccf8ea55db59a5e53f405e17a5468d9f62b/crypto/thread_win.c#L207-L218) in 5.6.0. [[link]](https://github.com/aws/aws-lc/pull/3405) [[link]](https://github.com/aws/aws-lc/commit/8cca33b97eb64be944a3d90406230676e8a7b931)
+- ~~requires Windows 7 minimum with mingw-w64~~ [[link]](https://github.com/aws/aws-lc/blob/6d2eb62ba375ebba7ab20ab277332f5bff9e13f0/CMakeLists.txt#L510) (by 5.0.0 this is no longer enforced for clang, and <Win7 support got unlocked for mingw-w64 in source [[link]](https://github.com/aws/aws-lc/pull/2668) [[link]](https://github.com/aws/aws-lc/pull/3239)). 
 - supports standard build system (cmake)
 - contributing: responsive, easy
 
