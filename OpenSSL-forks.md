@@ -35,6 +35,7 @@ does.
 - symbol hiding issues
 - very large source tarball (155+ MB, as of 5.12.0 in October 2026)
 - requires Windows 7 minimum with mingw-w64 [[link]](https://github.com/aws/aws-lc/blob/6d2eb62ba375ebba7ab20ab277332f5bff9e13f0/CMakeLists.txt#L510) (by 5.0.0 this is no longer enforced for clang, and <Win7 support got unlocked for mingw-w64 in source (gcc is still affected) [[link]](https://github.com/aws/aws-lc/pull/2668) [[link]](https://github.com/aws/aws-lc/pull/3239)).
+- multiple issues when building with gcc on macOS.
 - supports standard build system (cmake)
 - contributing: responsive, easy
 
