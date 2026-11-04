@@ -5,9 +5,11 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 - [RFC 8484 - DNS Queries over HTTPS (DoH)](https://tools.ietf.org/html/rfc8484)
 
 
-Please note that if you add your DNS-over-HTTPS server to this wiki, it may be included in various blocklists such as `Hagezi's DoH IP list`.
+Please note that if you add your DNS-over-HTTPS server to this wiki, it will be included in various blocklists.
 
-- https://github.com/hagezi/dns-blocklists
+- https://github.com/hagezi/dns-blocklists#bypass : Encrypted DNS servers/IPs
+- https://github.com/dibdot/DoH-IP-blocklists : contains the domain names and the IPv4/IPv6 addresses of public DoH server
+
 
 
 # Publicly available servers
