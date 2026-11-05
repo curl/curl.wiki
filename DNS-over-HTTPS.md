@@ -96,7 +96,6 @@ Please note that if you add your DNS-over-HTTPS server to this wiki, it will be 
 | **G**
 |[Gamban](https://gamban.com/)|https://dns.gamban.com/dns-query|:heavy_check_mark:|
 | [Google](https://developers.google.com/speed/public-dns/docs/doh) | https://dns.google/dns-query <br> DNS64: https://dns64.dns.google/dns-query <br> https://8888.google/dns-query | :heavy_check_mark: <br> :heavy_check_mark: <br> :heavy_check_mark:| Full RFC 8484 support, EDNS, DNSSEC, no filtering, support DoT
-|[Gottlieb Freitag](https://glf.wtf)|https://dns.glf.wtf/dns-query|:heavy_check_mark:|Block ads, support DoT
 |[Guardio](https://guard.io/)|https://dns.guard.io/dns-query|:heavy_check_mark:|
 | **H**
 |[Hafnova](https://www.hafnova.com/)|https://secure.hafnova.com/dns-query|:heavy_check_mark:|
@@ -193,7 +192,6 @@ Please note that if you add your DNS-over-HTTPS server to this wiki, it will be 
 | **V**
 |[v.recipes](https://v.recipes/dns/)|Unfiltered: https://v.recipes/dns-query<br>Adblock: https://v.recipes/dns-adblock<br>ECS Optimized: https://v.recipes/dns-ecs|:heavy_check_mark:|All variants benefit from anycast network, per-request pacing, and some more optimizations (DoH3, caching, etc.). See [the real-time DNS metrics and performance data](https://v.recipes/analytics) for information such as Cache Hit Rate, Requests Over Time, and more. Check the page directly for other information such as notes and [technical details](https://v.recipes/docs/dns/).
 |vaioswolke.xyz|https://dns.vaioswolke.xyz/dns-query|:heavy_check_mark:|
-|[VIA](https://viatech.com.tw)|https://doh.viatech.com.tw/dns-query|:heavy_check_mark:|Block ads, use Cloudflare upstream
 | v0dka.ru | https://v0dka.ru/dns-query | :heavy_check_mark: | Russia, no logging, no filtering, Unbound recursive resolver 
 | **W**
 |waringer-atg.de|https://abel.waringer-atg.de/dns-query|:heavy_check_mark:|
