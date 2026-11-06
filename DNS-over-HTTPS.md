@@ -172,6 +172,7 @@ Please note that if you add your DNS-over-HTTPS server to this wiki, it will be 
 |silen.org|https://dns.silen.org/dns-query|:heavy_check_mark:|Block ads
 |simplylinux.ch|https://dns.simplylinux.ch/dns-query|:heavy_check_mark:|support DoT & DoQ
 |skrep.eu|https://dns.skrep.eu/dns-query|:heavy_check_mark:|OpenNIC, block ads, support DoT & DoQ
+|[Sktr](https://sktr.com.tr/features)|https://dns.sktr.com.tr/dns-query|:heavy_check_mark:|Adblocking
 | Slinkyman.net | https://dns.slinkyman.net/dns-query | :heavy_check_mark: | Adblocking, use Cloudflare upstream, support DoT
 |[SmartGuard](https://www.smartguard.io/en#server)|https://dns.smartguard.io/dns-query|:heavy_check_mark:|Customizable policy and filtering, support DoT
 |[Startup Stack](https://startupstack.tech)|https://dns.startupstack.tech/dns-query|:heavy_check_mark:| Support DoT
