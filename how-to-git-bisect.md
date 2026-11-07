@@ -17,7 +17,18 @@ git bisect good curl-7_44_0
 bisect has now checked out the first commit to test. (Note commits are checked out automatically when you bisect.)
 - Build but no install (`autoreconf -fi && ./configure <opts> && make`).
 - Confirm libcurl and curl versions match (`src/curl -V` and compare curl and libcurl versions).
-- Attempt to reproduce problem using `src/curl`. (If problem is not 100% reproducible run multiple times to get an accurate result.)
+- Attempt to reproduce the problem using `src/curl`. (If problem is not 100% reproducible run multiple times to get an accurate result.)
+
+  - To reproduce in your own program, rebuild and run your program with the just built libcurl.
+    <br>
+    `gcc -o prog prog.c -I$REPODIR/include -L$REPODIR/lib/.libs -Wl,-rpath,$REPODIR/lib/.libs -lcurl`
+    <br>
+    `./prog`
+
+  - To reproduce in a program that you can't rebuild, you can try using LD_PRELOAD to load the just built libcurl before running the program. It may fail in unexpected ways depending on libcurl API or build differences when the program was built.
+    <br>
+    `LD_PRELOAD=$REPODIR/lib/.libs/libcurl.so ./prog`
+
 - Mark each commit **good** (no problem), **bad** (problem) or **skip** (failed to build or problem other than the one you're working on) using *one* of the respective commands shown below:
 
 ~~~
