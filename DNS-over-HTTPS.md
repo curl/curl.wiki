@@ -101,7 +101,7 @@ Please note that if you add your DNS-over-HTTPS server to this wiki, it will be 
 |[Guardio](https://guard.io/)|https://dns.guard.io/dns-query|:heavy_check_mark:|
 | **H**
 |[Hafnova](https://www.hafnova.com/)|https://secure.hafnova.com/dns-query|:heavy_check_mark:|
-|[HaGeZi DNS](https://github.com/hagezi/dns-servers)|Germany, Falkenstein https://root.hagezi.org/dns-query<br>Germany, Nuremberg https://wurzn.hagezi.org/dns-query<br>Finland, Helsinki https://juuri.hagezi.org/dns-query |:heavy_check_mark:|Free, non-commercial EU public DNS servers with security filtering
+|[HaGeZi DNS](https://github.com/hagezi/dns-servers)|Germany, Falkenstein https://root.hagezi.org/dns-query<br>Germany, Nuremberg https://wurzn.hagezi.org/dns-query<br>Finland, Helsinki https://juuri.hagezi.org/dns-query<br>Germany, Nuremberg https://ctif.hagezi.org/dns-query |:heavy_check_mark:|Free, non-commercial EU public DNS servers with security filtering
 |[Hakase](https://haka.se)|https://dns.haka.se/dns-query|:heavy_check_mark:|Block ads
 |[HNS DoH](https://welcome.hnsdoh.com/)|https://hnsdoh.com/dns-query| :heavy_check_mark: | Support DoT, also resolve Handshake domain
 |[Hostux.net](https://dns.hostux.net) |  Uncensored DNS: https://dns.hostux.net/dns-query <br> Adblocking DNS: https://dns.hostux.net/ads | :heavy_check_mark: <br> :heavy_check_mark: |DNSSEC, no EDNS Client-Subnet, not logging queries' content, hosted in Luxembourg.
