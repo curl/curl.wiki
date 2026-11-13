@@ -34,7 +34,7 @@ does.
 - requires MSVC for native Windows threading. [Fixed](https://github.com/aws/aws-lc/blob/51cbeccf8ea55db59a5e53f405e17a5468d9f62b/crypto/thread_win.c#L207-L218) for mingw-w64 + clang in 5.6.0 (gcc is unsupported). [[link]](https://github.com/aws/aws-lc/pull/3405) [[link]](https://github.com/aws/aws-lc/commit/8cca33b97eb64be944a3d90406230676e8a7b931)
 - symbol hiding issues
 - very large source tarball (155+ MB, as of 5.12.0 in October 2026)
-- requires Windows 7 minimum with mingw-w64 [[link]](https://github.com/aws/aws-lc/blob/6d2eb62ba375ebba7ab20ab277332f5bff9e13f0/CMakeLists.txt#L510) (by 5.0.0 this is no longer enforced for clang, and <Win7 support got unlocked for mingw-w64 in source (gcc is still affected) [[link]](https://github.com/aws/aws-lc/pull/2668) [[link]](https://github.com/aws/aws-lc/pull/3239)).
+- ~~requires Windows 7 minimum with mingw-w64~~ [[link]](https://github.com/aws/aws-lc/blob/6d2eb62ba375ebba7ab20ab277332f5bff9e13f0/CMakeLists.txt#L510) (by 5.0.0 this is no longer enforced for clang, and <Win7 support got unlocked for mingw-w64 in source for clang [[link]](https://github.com/aws/aws-lc/pull/2668) [[link]](https://github.com/aws/aws-lc/pull/3239)) also for gcc in 5.14.0+ [[link]](https://github.com/aws/aws-lc/pull/3660)
 - multiple issues when building with gcc on macOS [[link]](https://github.com/curl/curl-for-win/discussions/44#discussioncomment-19164132)
 - supports standard build system (cmake)
 - contributing: responsive, easy
