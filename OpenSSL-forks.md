@@ -79,7 +79,7 @@ This is a fork initially done by OpenBSD developers.
 - performance problems in OpenSSL 3 [[link]](https://www.haproxy.com/blog/state-of-ssl-stacks) [[link]](https://www.memorysafety.org/blog/rustls-server-perf/) [[link]](https://github.com/openssl/openssl/issues/19612)
 - large footprint [[link]](https://github.com/curl/curl-for-win/commit/c90c3c1ea5b9ddeed8b0f87afe2aff6dee0adb35)
 - depends on Linux kernel headers (`linux/mman.h`). Can be disabled by `no-secure-memory` build-time option.
-- throws a GUI `MessageBox()` in default Windows builds in some error cases. [[link]](https://github.com/openssl/openssl/commit/9f2027e56d9e82dc89f079ed285d5571cbee5592) [[link]](https://github.com/openssl/openssl/commit/b2b4dfcca6cf2230107a711f7af1cd8ee3f74229) [[link]](https://github.com/curl/curl-for-win/discussions/44#discussioncomment-19694064)
+- throws a GUI `MessageBox()` in default Windows builds in some error cases. [[link]](https://github.com/openssl/openssl/commit/9f2027e56d9e82dc89f079ed285d5571cbee5592) [[link]](https://github.com/openssl/openssl/commit/b2b4dfcca6cf2230107a711f7af1cd8ee3f74229) [[link]](https://github.com/curl/curl-for-win/discussions/44#discussioncomment-19694064) [[workaround]](https://github.com/curl/curl-for-win/commit/aa9c9d77ed7080191c99676972b63865f87f61e5)
 - uses non-standard build system
 - source code readability issues, API complexity [[talk]](https://youtu.be/RUIguklWwx0) [[article]](https://cryptography.io/en/latest/statements/state-of-openssl/)
 - contributing: complicated, also requires [CLA](https://openssl-library.org/policies/cla/)
