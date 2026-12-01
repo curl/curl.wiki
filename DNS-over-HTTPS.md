@@ -103,7 +103,7 @@ Please note that if you add your DNS-over-HTTPS server to this wiki, it will be 
 |[HaGeZi DNS](https://github.com/hagezi/dns-servers)|Germany, Falkenstein https://root.hagezi.org/dns-query<br>Germany, Nuremberg https://wurzn.hagezi.org/dns-query<br>Finland, Helsinki https://juuri.hagezi.org/dns-query<br>Germany, Nuremberg https://ctif.hagezi.org/dns-query |:heavy_check_mark:|Free, non-commercial EU public DNS servers with security filtering
 |[Hakase](https://haka.se)|https://dns.haka.se/dns-query|:heavy_check_mark:|Block ads
 |[HNS DoH](https://welcome.hnsdoh.com/)|https://hnsdoh.com/dns-query| :heavy_check_mark: | Support DoT, also resolve Handshake domain
-|[Hostux.net](https://dns.hostux.net) |  Uncensored DNS: https://dns.hostux.net/dns-query <br> Adblocking DNS: https://dns.hostux.net/ads | :heavy_check_mark: <br> :heavy_check_mark: |DNSSEC, no EDNS Client-Subnet, not logging queries' content, hosted in Luxembourg.
+|[HostuxDNS](https://dns.hostux.net) | Standard (no filtering): https://dns.hostux.net/dns-query <br> Balanced (ads, trackers): https://dns.hostux.net/ads <br> Family (Balanced + adult, gambling): https://dns.hostux.net/family <br> Strict (Balanced + tracking, threats): https://dns.hostux.net/strict | :heavy_check_mark: <br> :heavy_check_mark: <br> :heavy_check_mark: <br> :heavy_check_mark: | Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk, HTTP/2 and HTTP/3, also DoT and DoQ, custom profiles from 30 blocklists, hosted in Luxembourg.
 | Huque | https://doth.huque.com/dns-query | :heavy_check_mark: | Support DoT
 | **I**
 | [In-Berlin](https://wiki.in-berlin.de/dns) | https://dns1.in-berlin.de/dns-query<br>https://dns2.in-berlin.de/dns-query | :heavy_check_mark: | Support DoT
