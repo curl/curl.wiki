@@ -34,6 +34,8 @@ Please note that if you add your DNS-over-HTTPS server to this wiki, it will be 
 
 Please ensure that comments and status flags are filled in accurately.
 
+- Download this data as **JSON** or **DNSStamp** format: https://github.com/DNSStamp/DNS-over-HTTPS
+
 | Name | DOH URL | Working | No Logging? | No Filter? | DNSSEC? | Comment |
 |---|---|---|---|---|---|---|
 | **A** |  |  |  |  |  |  |
