@@ -24,7 +24,8 @@ dig +dnssec dnssec-failed.org A +noall +answer
 ```
 
 
-Please ensure that comments and status flags (`:heavy_check_mark:` or `:x:`) are filled in accurately.
+Please ensure that comments and status flags (`:heavy_check_mark:` or `:x:`) are filled in accurately. Take a look at `AdGuard` section for example.
+
 
 - Working servers can be tested like this:
 
@@ -40,6 +41,7 @@ curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-que
 | [AdFilter](https://adfilter.net/) | Perth: https://per.adfilter.net/dns-query<br>Adelaide: https://adl.adfilter.net/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking, aggregated statistics kept for 30 days. Also support DoT |
 | Adfreedns | https://adfreedns.top/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking. Also support DoT & DoQ |
 | [AdGuard](https://adguard-dns.io/en/public-dns.html) | Default: https://dns.adguard-dns.com/dns-query <br> Family protection: https://family.adguard-dns.com/dns-query <br> Uncensored: https://unfiltered.adguard-dns.com/dns-query <br> | :x: | :x: | :heavy_check_mark: | Default provides ad-blocking at DNS level, while Family protection adds adult site blocking. DNSSEC enabled and TLS 1.3. Also support DoT & DoQ |
+| [AdGuard Uncensored](https://adguard-dns.io/en/public-dns.html) | https://unfiltered.adguard-dns.com/dns-query | :x: | :heavy_check_mark: | :heavy_check_mark: | DNSSEC enabled and TLS 1.3. Also support DoT & DoQ |
 | [AliDNS](https://alidns.com) | https://dns.alidns.com/dns-query | :x: | :x: | :heavy_check_mark: | Also support DoT & DoQ |
 | [Andrews & Arnold](https://aa.net.uk/dns) | https://dns.aa.net.uk/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | no logging (see [DNS Disclaimer](https://www.aa.net.uk/legal/dohdot-disclaimer/)), also support DoT |
 | [Angry.im](https://angry.im) | https://doh.angry.im/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, OpenNIC |
