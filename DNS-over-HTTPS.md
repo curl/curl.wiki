@@ -17,15 +17,12 @@ Please note that if you add your DNS-over-HTTPS server to this wiki, it will be 
 
 - `No Filter`: The service does not filter or block any domains. Resolvers enabling [DNS rebinding filter](https://github.com/DNSCrypt/dnscrypt-resolvers/issues/813) is considered filtering.
 
-- `DNSSEC`: The service validates DNSSEC signatures. Test this using:
+- `DNSSEC`: The service validates DNSSEC signatures. Test this using: `dig +dnssec dnssec-failed.org A +noall +answer`
 
-  ```bash
-  dig +dnssec dnssec-failed.org A +noall +answer
-  ```
 
 Please ensure that comments and status flags are filled in accurately.
 
-- Download this data as **JSON** or **DNS Stamp** format: https://github.com/DNSStamp/DNS-over-HTTPS
+- Download this data as **JSON** or **DNS Stamp** format: https://github.com/dohduuh/DNS-over-HTTPS/
 
 | Name | DOH URL | No Logging? | No Filter? | DNSSEC? | Comment |
 |---|---|---|---|---|---|
