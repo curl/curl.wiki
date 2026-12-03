@@ -159,6 +159,7 @@ Please ensure that comments and status flags are filled in accurately.
 | [NiYaWe](https://www.niyawe.de/) | https://doh.niyawe.de/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT through `dot.niyawe.de` |
 | [Njalla](https://dns.njal.la/) | https://dns.njal.la/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | Non logging, based in Sweden |
 |novg.net|https://dns.novg.net/dns-query| :x: | :x: | :heavy_check_mark: | |
+| [null31](https://ibuki.cgnat.net) | https://ibuki.cgnat.net/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Based in Brazil / doh-server (nginx - unbound) / dot-server (unbound) / DNSSEC / QNAME minimization / Uncensored / no logging, no ECS, hosted on Oracle Cloud VPS by [null31](https://gitlab.com/null31/DoT-DoH-public-config), support DoT |
 | **O** |  |  |  |  |  |
 | [Omada](https://omada.cafe/services/dns) | https://dns.omada.cafe/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking, also support DoT |
 | [OpenBLD.net](https://openbld.net/) | https://ada.openbld.net/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, malicious. Support DoT, DoH - HTTP/2, TLSv1.3. Without DNS leaks. Use own upstreams and update services. |
@@ -170,6 +171,7 @@ Please ensure that comments and status flags are filled in accurately.
 |[plan9-dns](https://github.com/jlongua/plan9-dns)|New Jersey: https://kronos.plan9-dns.com/dns-query<br>Mexico: https://helios.plan9-dns.com/dns-query| :x: | :x: | :heavy_check_mark: | |
 | [PlumeDNS](https://plumedns.com) | https://privacy.plumedns.com/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, support DoT & DoQ |
 | [Practically Unhackable](https://practicallyunhackable.com/dns) | https://dns.practicallyunhackable.com/dns-query | :x: | :x: | :heavy_check_mark: | Also support DoT |
+| publicarray [dns.seby.io](https://dns.seby.io) | https://doh.seby.io/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | Australian server that runs [@m13253's Go implementation](https://github.com/m13253/dns-over-https), OpenNIC, Unbound with DNSSEC, No ECS, and No logs. Support DoT |
 | **Q** |  |  |  |  |  |
 | [Quad9](https://quad9.net) | 9.9.9.9 (Secure): A threat-blocking, privacy-first recursive DNS service. <br> https://dns.quad9.net/dns-query <br> https://dns9.quad9.net/dns-query <br><br> 9.9.9.10 (No Threat Blocking): For users who want to take advantage of privacy-first recursive DNS service, but do not want threat blocking. <br> https://dns10.quad9.net/dns-query <br><br> 9.9.9.11 (Secure + ECS): For users who do not route to the closest-possible Quad9 location, use 9.9.9.11 for better CDN performance. <br> https://dns11.quad9.net/dns-query <br><br> 9.9.9.12 (No Threat Blocking + ECS): For users who do not route to the closest-possible Quad9 location, and also do not want threat blocking, use 9.9.9.12 for better CDN performance. <br> https://dns12.quad9.net/dns-query | :x: | :x: | :heavy_check_mark: | <br> _dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers_ <br><br> 9.9.9.9 - Malware blocking, DNSSEC validation <br> 9.9.9.10 - No malware blocking, no DNSSEC validation <br> 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled <br> 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT |
 | [Quiet Rocks](https://quiet.rocks) | https://dns.quiet.rocks/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, support DoT |
@@ -219,9 +221,6 @@ Please ensure that comments and status flags are filled in accurately.
 | [zdn.ro](https://zdn.ro) | https://zdn.ro/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream and AdGuard browsing security web service, support DoT & DoQ |
 | **0-9** |  |  |  |  |  |
 | [4NetGuides](https://4netguides.org) | https://ns2.4netguides.org/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, support DoT |
-| **Others** |  |  |  |  |  |
-| [@null31](https://ibuki.cgnat.net) | https://ibuki.cgnat.net/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Based in Brazil / doh-server (nginx - unbound) / dot-server (unbound) / DNSSEC / QNAME minimization / Uncensored / no logging, no ECS, hosted on Oracle Cloud VPS by [null31](https://gitlab.com/null31/DoT-DoH-public-config), support DoT |
-| @publicarray [dns.seby.io](https://dns.seby.io) | https://doh.seby.io/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | Australian server that runs [@m13253's Go implementation](https://github.com/m13253/dns-over-https), OpenNIC, Unbound with DNSSEC, No ECS, and No logs. Support DoT |
 
 
 ---
