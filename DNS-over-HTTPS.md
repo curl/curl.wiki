@@ -120,7 +120,7 @@ curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-que
 | [FutaDNS](https://site.futa.gg/) | https://doh.futa.gg/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, support DoT through `dot.futa.gg` |
 | **G** |  |  |  |  |  |
 |[Gamban](https://gamban.com/)|https://dns.gamban.com/dns-query| :x: | :x: | :heavy_check_mark: | |
-| [Google](https://developers.google.com/speed/public-dns/docs/doh) | https://dns.google/dns-query <br> DNS64: https://dns64.dns.google/dns-query <br> https://8888.google/dns-query | :x: | :heavy_check_mark: | :heavy_check_mark: | Full RFC 8484 support, EDNS, DNSSEC, no filtering, support DoT |
+| [Google](https://developers.google.com/speed/public-dns/docs/doh) | https://dns.google/dns-query <br> DNS64: https://dns64.dns.google/dns-query <br> https://8888.google/dns-query <br> https://8.8.8.8/dns-query | :x: | :heavy_check_mark: | :heavy_check_mark: | Full RFC 8484 support, EDNS, DNSSEC, no filtering, support DoT |
 |[Guardio](https://guard.io/)|https://dns.guard.io/dns-query| :x: | :x: | :heavy_check_mark: | |
 | **H** |  |  |  |  |  |
 |[Hafnova](https://www.hafnova.com/)|https://secure.hafnova.com/dns-query| :x: | :x: | :heavy_check_mark: | |
