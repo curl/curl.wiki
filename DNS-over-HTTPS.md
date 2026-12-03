@@ -49,7 +49,6 @@ Please ensure that comments and status flags are filled in accurately.
 |[Belnet](https://dns.belnet.be)|https://dns.belnet.be/dns-query| :x: | :x: | :heavy_check_mark: | |
 |[Ben Hocking](https://bmwhocking.com)|https://dns.bmwhocking.com/dns-query| :x: | :x: | :heavy_check_mark: | |
 | [BITServices](https://www.bitservices.io/) | https://dns.bitservices.io/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking, use Cloudflare upstream, also support DoT & DoQ |
-| [Blokada DNS](https://community.blokada.org/t/the-benefits-of-blokada-dns/6646) | https://dns.blokada.org/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | No logging, also support DoT |
 | [Blue Shield Umbrella](https://blue-shield.at) | https://rfree1.blue-shield.at/dns-query<br>https://rfree2.blue-shield.at/dns-query | :x: | :x: | :heavy_check_mark: | Also support DoT |
 | brembeck.cloud | https://dns.brembeck.cloud/dns-query | :x: | :x: | :heavy_check_mark: | Block ads & porn, use AdGuard browsing security and parental control web service |
 | [busold.ws](https://busold.ws) | https://dns.busold.ws/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, also support DoT |
@@ -94,7 +93,6 @@ Please ensure that comments and status flags are filled in accurately.
 | d94.xyz | https://dns.d94.xyz/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, support DoT |
 | **E** |  |  |  |  |  |
 | [Easy HNS](https://easyhns.com/) | https://dns.easyhns.com/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT, also resolve Handshake domains |
-| [Ekinao](https://www.ekinao.com/publicdns.html) | https://dns.ekinao.com/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | No logging, DNSSEC, no filter |
 | [Elemental Software](https://elemental.software) | https://dns.elemental.software/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
 |[envs.net](https://help.envs.net/#public_dns-server)|https://dns.envs.net/dns-query| :x: | :x: | :heavy_check_mark: | |
 | **F** |  |  |  |  |  |
@@ -116,7 +114,6 @@ Please ensure that comments and status flags are filled in accurately.
 |[Hafnova](https://www.hafnova.com/)|https://secure.hafnova.com/dns-query| :x: | :x: | :heavy_check_mark: | |
 | [HaGeZi DNS](https://github.com/hagezi/dns-servers) | Germany, Falkenstein https://root.hagezi.org/dns-query<br>Germany, Nuremberg https://wurzn.hagezi.org/dns-query<br>Finland, Helsinki https://juuri.hagezi.org/dns-query<br>Germany, Nuremberg https://ctif.hagezi.org/dns-query | :x: | :x: | :heavy_check_mark: | Free, non-commercial EU public DNS servers with security filtering |
 | [Hakase](https://haka.se) | https://dns.haka.se/dns-query | :x: | :x: | :heavy_check_mark: | Block ads |
-| [HNS DoH](https://welcome.hnsdoh.com/) | https://hnsdoh.com/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT, also resolve Handshake domain |
 | [HostuxDNS](https://dns.hostux.net) | Standard (no filtering): https://dns.hostux.net/dns-query <br> Balanced (ads, trackers): https://dns.hostux.net/ads <br> Family (Balanced + adult, gambling): https://dns.hostux.net/family <br> Strict (Balanced + tracking, threats): https://dns.hostux.net/strict | :heavy_check_mark: | :x: | :heavy_check_mark: | Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk, HTTP/2 and HTTP/3, also DoT and DoQ, custom profiles from 30 blocklists, hosted in Luxembourg. |
 | Huque | https://doth.huque.com/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
 | **I** |  |  |  |  |  |
@@ -145,13 +142,11 @@ Please ensure that comments and status flags are filled in accurately.
 | mateo.ovh | https://dns.mateo.ovh/dns-query | :x: | :x: | :heavy_check_mark: | Block ads & porn, use Cloudflare upstream, AdGuard browsing security web service, support DoT & DoQ |
 |[Mayx](https://mayx.eu.org)|https://dns.mayx.eu.org/dns-query| :x: | :x: | :heavy_check_mark: | |
 | meddy94.de | https://adguard.meddy94.de/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking, support DoT |
-| mh4ckt3mh4ckt1c4s.xyz | https://dns.mh4ckt3mh4ckt1c4s.xyz/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, support DoT |
-| m-it.ro | https://addns1.m-it.ro/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream and AdGuard browsing security web service |
 | mmmalia.com | https://doh.mmmalia.com/dns-query | :x: | :x: | :heavy_check_mark: | Block ads & porn, use AdGuard parental control web service |
 | [mydns.network](https://mydns.network) | Uncensored: https://freedom.mydns.network/dns-query <br> Paranoia (no Google/Cloudflare): https://paranoia.mydns.network/dns-query <br> Adblocking: https://adblock.mydns.network/dns-query <br> Family: https://family.mydns.network/dns-query | :x: | :x: | :heavy_check_mark: | Public DoH server powered by Cloudflare Workers. Uniquely disguises your queries by relaying queries your behalf to upstream DoH servers with no IP address information. [Open source](https://github.com/matthewgall/doh-proxy), deploy your own instance at any time! Also support DoT |
 | [MZJ Technology](https://mzjtechnology.com) | https://dns.mzjtechnology.com/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
 | **N** |  |  |  |  |  |
-| nashkan.net | https://ae-fuj-w-p-1.nashkan.net/dns-query<br>https://ae-fuj-w-p-2.nashkan.net/dns-query<br>https://ae-fuj-w-p-3.nashkan.net/dns-query<br>https://au-syd-w-f-1.nashkan.net/dns-query<br>https://gb-lon-w-p-2.nashkan.net/dns-query<br>https://ro-buc-w-p-1.nashkan.net/dns-query<br>https://sg-w-p-1.nashkan.net/dns-query<br>https://us-chi-w-p-1.nashkan.net/dns-query<br>https://us-jac-w-f-1.nashkan.net/dns-query<br>https://us-jac-w-p-1.nashkan.net/dns-query<br>https://us-kan-w-p-1.nashkan.net/dns-query<br>https://us-nyc-w-p-1.nashkan.net/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream with malware filtering |
+| nashkan.net | https://ae-fuj-w-p-1.nashkan.net/dns-query<br>https://ae-fuj-w-p-2.nashkan.net/dns-query<br>https://ae-fuj-w-p-3.nashkan.net/dns-query<br>https://au-syd-w-f-1.nashkan.net/dns-query<br>https://gb-lon-w-p-2.nashkan.net/dns-query<br>https://ro-buc-w-p-1.nashkan.net/dns-query<br>https://sg-w-p-1.nashkan.net/dns-query<br>https://us-chi-w-p-1.nashkan.net/dns-query<br>https://us-nyc-w-p-1.nashkan.net/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream with malware filtering |
 | neeb.it | https://dns.neeb.it/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, support DoT |
 | [NextDNS](https://nextdns.io) | https://dns.nextdns.io | :x: | :heavy_check_mark: | :heavy_check_mark: | The first cloud-based private DNS service that gives you full control over what is allowed and what is blocked on the Internet. 300,000 domain resolution per month is free with non-filtering afterward until the end of the month. Granular dashboard, Each account can create multiple configurations, which can be used for multiple devices with prefixes to track activities on the dashboard. [Create a config ID](https://my.nextdns.io/start), support DoT & DoQ |
 | [Nick Slowinski](https://nick-slowinski.de) | https://dns.nick-slowinski.de/dns-query | :x: | :x: | :heavy_check_mark: | Block ads |
@@ -190,7 +185,6 @@ Please ensure that comments and status flags are filled in accurately.
 | silen.org | https://dns.silen.org/dns-query | :x: | :x: | :heavy_check_mark: | Block ads |
 | simplylinux.ch | https://dns.simplylinux.ch/dns-query | :x: | :x: | :heavy_check_mark: | support DoT & DoQ |
 | skrep.eu | https://dns.skrep.eu/dns-query | :x: | :x: | :heavy_check_mark: | OpenNIC, block ads, support DoT & DoQ |
-| [Sktr](https://sktr.com.tr/features) | https://dns.sktr.com.tr/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking |
 | Slinkyman.net | https://dns.slinkyman.net/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking, use Cloudflare upstream, support DoT |
 | [SmartGuard](https://www.smartguard.io/en#server) | https://dns.smartguard.io/dns-query | :x: | :x: | :heavy_check_mark: | Customizable policy and filtering, support DoT |
 | [Startup Stack](https://startupstack.tech) | https://dns.startupstack.tech/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
@@ -210,13 +204,10 @@ Please ensure that comments and status flags are filled in accurately.
 | **V** |  |  |  |  |  |
 | [v.recipes](https://v.recipes/dns/) | Unfiltered: https://v.recipes/dns-query<br>Adblock: https://v.recipes/dns-adblock<br>ECS Optimized: https://v.recipes/dns-ecs | :x: | :x: | :heavy_check_mark: | All variants benefit from anycast network, per-request pacing, and some more optimizations (DoH3, caching, etc.). See [the real-time DNS metrics and performance data](https://v.recipes/analytics) for information such as Cache Hit Rate, Requests Over Time, and more. Check the page directly for other information such as notes and [technical details](https://v.recipes/docs/dns/). |
 |vaioswolke.xyz|https://dns.vaioswolke.xyz/dns-query| :x: | :x: | :heavy_check_mark: | |
-| v0dka.ru | https://v0dka.ru/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Russia, no logging, no filtering, Unbound recursive resolver |
 | **W** |  |  |  |  |  |
 |waringer-atg.de|https://abel.waringer-atg.de/dns-query| :x: | :x: | :heavy_check_mark: | |
 | [Wikimedia DNS](https://wikitech.wikimedia.org/wiki/Wikimedia_DNS) | https://wikimedia-dns.org/dns-query | :x: | :heavy_check_mark: | :heavy_check_mark: | No filtering, no ECS except for Wikimedia-run servers, QNAME minimization enabled, DNSSEC validation enforced. Requests are served by the nearest Wikimedia data center, support DoT |
 | [W3C TAG](https://w3ctag.org) | https://dns.w3ctag.org/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
-| **Y** |  |  |  |  |  |
-| [YunZheng LAB DNS](https://orbit.yunzheng.space/public-resolver/) | Unfiltered: https://dns.yunzheng.space/dns-query <br> Filtered (ads, trackers, malware): https://filter.dns.yunzheng.space/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | Anycast, DNSSEC validation, no logging, support DoT & DoQ. Run by a non-profit research lab (AS204921) |
 | **Z** |  |  |  |  |  |
 | [zdn.ro](https://zdn.ro) | https://zdn.ro/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream and AdGuard browsing security web service, support DoT & DoQ |
 | **0-9** |  |  |  |  |  |
