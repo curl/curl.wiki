@@ -216,6 +216,8 @@ curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-que
 |waringer-atg.de|https://abel.waringer-atg.de/dns-query| :x: | :x: | :heavy_check_mark: | |
 | [Wikimedia DNS](https://wikitech.wikimedia.org/wiki/Wikimedia_DNS) | https://wikimedia-dns.org/dns-query | :x: | :heavy_check_mark: | :heavy_check_mark: | No filtering, no ECS except for Wikimedia-run servers, QNAME minimization enabled, DNSSEC validation enforced. Requests are served by the nearest Wikimedia data center, support DoT |
 | [W3C TAG](https://w3ctag.org) | https://dns.w3ctag.org/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
+| **Y** |  |  |  |  |  |
+| [YunZheng LAB DNS](https://orbit.yunzheng.space/public-resolver/) | Unfiltered: https://dns.yunzheng.space/dns-query <br> Filtered (ads, trackers, malware): https://filter.dns.yunzheng.space/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | Anycast, DNSSEC validation, no logging, support DoT & DoQ. Run by a non-profit research lab (AS204921) |
 | **Z** |  |  |  |  |  |
 | [zdn.ro](https://zdn.ro) | https://zdn.ro/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream and AdGuard browsing security web service, support DoT & DoQ |
 | **0-9** |  |  |  |  |  |
