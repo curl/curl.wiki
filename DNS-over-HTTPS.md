@@ -22,6 +22,7 @@ Please note that if you add your DNS-over-HTTPS server to this wiki, it will be 
 
 Please ensure that comments and status flags are filled in accurately.
 
+- Working servers can be tested like this: `curl -kv -H 'Accept: application/dns-message' 'https://{DOH Server Here}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'`
 - Download this data as **JSON** or **DNS Stamp** format: https://github.com/dohduuh/DNS-over-HTTPS/
 
 | Name | DOH URL | No Logging? | No Filter? | DNSSEC? | Comment |
