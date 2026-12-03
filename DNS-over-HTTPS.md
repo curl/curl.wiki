@@ -33,7 +33,7 @@ Please ensure that comments and status flags (`:heavy_check_mark:` or `:x:`) are
 curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'
 ```
 
-- Download this data as **JSON** or **DNS Stamp** format: https://github.com/dohduuh/DNS-over-HTTPS/
+- Download this data as **JSON** or **DNS [Stamp](https://dnscrypt.info/stamps)** format: https://github.com/dohduuh/DNS-over-HTTPS/
 
 | Name | DOH URL | No Logging? | No Filter? | DNSSEC? | Comment |
 |---|---|---|---|---|---|
@@ -305,9 +305,3 @@ curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-que
 |[nss-tls](https://github.com/dimkr/nss-tls)|Dima Krasner| a daemon that makes gethostbyname(), getaddrinfo(), etc. happen through DoH, without any change to applications, thus transparently migrating all applications that don't use their own resolver (like some browsers) from DNS to DoH.|
 |[quart-doh](https://github.com/treussart/quart-doh)|Matthieu Treussart| HTTP/2 server who serves a DOH proxy written in Python, with [Quart](https://pgjones.gitlab.io/quart/index.html) Python web microframework.|
 |[serverless-dns](https://github.com/serverless-dns/serverless-dns)|[RethinkDNS](https://rethinkdns.com/)| Host your own RethinkDNS instance on Cloudflare Worker, support customizable filter from URL parameter |
-
-
-# Other
-
-* [Script to parse DoH provider URLs from this wiki page](https://gist.github.com/kimbo/dd65d539970e3a28a10628f15398247b)
-* [DNSCrypt.info: Interactive list of public DNS servers:](https://dnscrypt.info/public-servers/)
