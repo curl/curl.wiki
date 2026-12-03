@@ -35,7 +35,7 @@ Please ensure that comments and status flags are filled in accurately.
 | Adfreedns | https://adfreedns.top/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking. Also support DoT & DoQ |
 | [AdGuard](https://adguard-dns.io/en/public-dns.html) | Default: https://dns.adguard-dns.com/dns-query <br> Family protection: https://family.adguard-dns.com/dns-query <br> Uncensored: https://unfiltered.adguard-dns.com/dns-query <br> | :x: | :x: | :heavy_check_mark: | Default provides ad-blocking at DNS level, while Family protection adds adult site blocking. DNSSEC enabled and TLS 1.3. Also support DoT & DoQ |
 | [AliDNS](https://alidns.com) | https://dns.alidns.com/dns-query | :x: | :x: | :heavy_check_mark: | Also support DoT & DoQ |
-| [Andrews & Arnold](https://aa.net.uk/dns) | https://dns.aa.net.uk/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | no logging (see [DNS Disclaimer](https://www.aa.net.uk/legal/dohdot-disclaimer/)), also support DoT |
+| [Andrews & Arnold](https://aa.net.uk/dns) | https://dns.aa.net.uk/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | no logging (see [DNS Disclaimer](https://www.aa.net.uk/legal/dohdot-disclaimer/)), also support DoT |
 | [Angry.im](https://angry.im) | https://doh.angry.im/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, OpenNIC |
 | anon.no | https://dns.anon.no/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use AdGuard browsing security web service, also support DoT & DoQ |
 | applewebkit.dev | https://dns.applewebkit.dev/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, also support DoT |
