@@ -93,6 +93,7 @@ Please ensure that comments and status flags are filled in accurately.
 | d94.xyz | https://dns.d94.xyz/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, support DoT |
 | **E** |  |  |  |  |  |
 | [Easy HNS](https://easyhns.com/) | https://dns.easyhns.com/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT, also resolve Handshake domains |
+| [Ekinao](https://www.ekinao.com/publicdns.html) | https://dns.ekinao.com/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | No logging, DNSSEC, no filter |
 | [Elemental Software](https://elemental.software) | https://dns.elemental.software/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
 |[envs.net](https://help.envs.net/#public_dns-server)|https://dns.envs.net/dns-query| :x: | :x: | :heavy_check_mark: | |
 | **F** |  |  |  |  |  |
