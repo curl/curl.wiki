@@ -145,7 +145,8 @@ curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-que
 | [La Contre-Voie](https://lacontrevoie.fr/en/services/doh/) | https://doh.lacontrevoie.fr/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | Supports DNSSEC and IPv6, not logging queries' content, uses [unbound](https://github.com/NLnetLabs/unbound/). Commits for net neutrality, hosted in France. |
 | [le_dns](https://ledns.eu/) | https://ledns.eu/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT & DoQ |
 | [Liberador.net](https://liberador.net) | https://dns.liberador.net | :x: | :x: | :heavy_check_mark: | Support DoT |
-| [LibreDNS](https://libredns.gr/) | Non-filtering: https://doh.libredns.gr/dns-query <br> Adblocking: https://doh.libredns.gr/noads | :heavy_check_mark: | :x: | :heavy_check_mark: | Non-logging, OpenNIC, support DoT |
+| [LibreDNS](https://libredns.gr/) | Adblocking: https://doh.libredns.gr/noads | :heavy_check_mark: | :x: | :heavy_check_mark: | Non-logging, OpenNIC, support DoT |
+| [LibreDNS](https://libredns.gr/) Non-filtering | https://doh.libredns.gr/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Non-logging, OpenNIC, support DoT |
 |loadlow.me|https://loadlow.me/dns-query| :x: | :x: | :heavy_check_mark: | |
 | [LobbyGod](https://lobbygod.com/) | https://dns.lobbygod.com/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
 | [LuMa Medien](https://luma-medien.com) | https://dns.luma-medien.com/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use AdGuard browsing security web service, support DoT & DoQ |
