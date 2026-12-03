@@ -17,12 +17,21 @@ Please note that if you add your DNS-over-HTTPS server to this wiki, it will be 
 
 - `No Filter`: The service does not filter or block any domains. Resolvers enabling [DNS rebinding filter](https://github.com/DNSCrypt/dnscrypt-resolvers/issues/813) is considered filtering.
 
-- `DNSSEC`: The service validates DNSSEC signatures. Test this using: `dig +dnssec dnssec-failed.org A +noall +answer`
+- `DNSSEC`: The service validates DNSSEC signatures. Test this using:
+
+```
+dig +dnssec dnssec-failed.org A +noall +answer
+```
 
 
-Please ensure that comments and status flags are filled in accurately.
+Please ensure that comments and status flags (`:heavy_check_mark:` or `:x:`) are filled in accurately.
 
-- Working servers can be tested like this: `curl -kv -H 'Accept: application/dns-message' 'https://{DOH Server Here}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'`
+- Working servers can be tested like this:
+
+```
+curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'
+```
+
 - Download this data as **JSON** or **DNS Stamp** format: https://github.com/dohduuh/DNS-over-HTTPS/
 
 | Name | DOH URL | No Logging? | No Filter? | DNSSEC? | Comment |
@@ -213,6 +222,7 @@ Please ensure that comments and status flags are filled in accurately.
 | [4NetGuides](https://4netguides.org) | https://ns2.4netguides.org/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, support DoT |
 
 <!-- end of table -->
+<!-- To Editors: please do not remove above end-of-table marker, thank you. -->
 
 ---
 
