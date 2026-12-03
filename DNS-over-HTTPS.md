@@ -98,10 +98,10 @@ curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-que
 | [DNSDOH](https://dnsdoh.art/) | https://dnsdoh.art/dns-query | :x: | :x: | :heavy_check_mark: | A public resolver on 194.180.189.33. It filters ads, trackers, malware and phishing with four public blocklists, and answers over four encrypted transports. |
 | [DNSPod](https://docs.dnspod.cn/public-dns/dot-doh/) | https://dns.pub/dns-query | :x: | :x: | :heavy_check_mark: | Operated by Tencent Cloud, support DoT |
 |doh.beauty|https://doh.beauty| :x: | :x: | :heavy_check_mark: | |
-| doh.best | https://doh.best/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | |
+| doh.best | https://doh.best/dns-query | :x: | :x: | :heavy_check_mark: | |
 |doh.buzz|https://doh.buzz/dns-query| :x: | :x: | :heavy_check_mark: | |
-| doh.haus | https://doh.haus/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | |
-| doh.lv | https://doh.lv/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | |
+| doh.haus | https://doh.haus/dns-query | :x: | :x: | :heavy_check_mark: | |
+| doh.lv | https://doh.lv/dns-query | :x: | :x: | :heavy_check_mark: | |
 | [domreg.lt](https://domreg.lt) | https://doh.domreg.lt/dns-query | :x: | :x: | :heavy_check_mark: | Block porn & gambling, support DoT |
 | dshubham.xyz | https://agh.dshubham.xyz/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, support DoT & DoQ |
 | [Dukun.de](https://dukun.de/) | https://dukun.de/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
