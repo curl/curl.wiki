@@ -199,6 +199,7 @@ Please ensure that comments and status flags are filled in accurately.
 | [Tiarap](https://doh.tiar.app/) | https://doh.tiar.app/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | Block ads, tracking, malware, scam and phising domains. No Logging, [dns0x20](https://tools.ietf.org/html/draft-vixie-dnsext-dns0x20-00), No [ECS](https://tools.ietf.org/html/rfc7871), DNSSEC Validation |
 | **U** |  |  |  |  |  |
 | [UncensoredDNS](https://blog.uncensoreddns.org/dns-servers/) | https://anycast.uncensoreddns.org/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT & DoQ |
+| [Unruly Citizen](https://www.unrulycitizen.com/index.html#dns) | https://xyz01-srv.unrulycitizen.com/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | support DoT & DoQ |
 | unx.io | https://dns.unx.io/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, support DoT |
 | [Usable Privacy](https://docs.usableprivacy.com/dns) | https://adfree.usableprivacy.net/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, support DoT |
 | **V** |  |  |  |  |  |
