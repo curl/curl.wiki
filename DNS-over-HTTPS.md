@@ -211,6 +211,7 @@ Please ensure that comments and status flags are filled in accurately.
 | **0-9** |  |  |  |  |  |
 | [4NetGuides](https://4netguides.org) | https://ns2.4netguides.org/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, support DoT |
 
+<!-- end of table -->
 
 ---
 
