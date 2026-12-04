@@ -57,6 +57,7 @@ curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query' --head https://example.com
 | anon.no | https://dns.anon.no/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use AdGuard browsing security web service, also support DoT & DoQ |
 | applewebkit.dev | https://dns.applewebkit.dev/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, also support DoT |
 | [Aquilenet DNS](https://dns.aquilenet.fr/) | https://dns.aquilenet.fr/dns-query | :x: | :heavy_check_mark: | :heavy_check_mark: | Non profit ISP DIY in France. Support IPv4+IPv6, DoT, uncensored, unfiltered, encrypted, DNSSEC |
+| alekberg | https://dnsnl.alekberg.net/dns-query | :x: | :x: | :heavy_check_mark: | |
 | [arnor.org](https://arnor.org) | https://nsec.arnor.org/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, malware, phishing. support DoT, DoQ & DoH3. Only logs filtered URLs. Redirects some URLs for privacy. DNSSEC is enforced. (see [DNS Disclaimer](https://arnor.org/nsec_disclaimer.txt)) |
 | Asteri Moon | https://dns.asterimoon.com/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking, also support DoT |
 |a47.me|https://dns.a47.me/dns-query| :x: | :x: | :heavy_check_mark: | |
