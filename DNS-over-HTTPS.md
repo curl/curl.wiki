@@ -30,8 +30,12 @@ Please ensure that comments and status flags (`:heavy_check_mark:` or `:x:`) are
 - Working servers can be tested like this:
 
 ```
-> Resolve "icann.org" to the DoH server.
-curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'
+> Resolve "icann.org" to the DoH server. This is a standard method.
+curl -v -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'
+
+> Resolve "icann.org" to the DoH server. This Cloudflare-style JSON format is unofficial.
+> not all DoH servers accept this.
+curl -v -H 'Accept: application/dns-json' 'https://{DOH_SERVER_HERE}/dns-query?name=icann.org&type=A'
 
 > Resolve "example.com" using the DoH, then send HEAD request
 curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query'--head https://example.com
