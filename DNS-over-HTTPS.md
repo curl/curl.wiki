@@ -30,7 +30,7 @@ Please ensure that comments and status flags (`:heavy_check_mark:` or `:x:`) are
 - Working servers can be tested like this:
 
 ```
-curl -kv -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'
+curl -I https://example.com --doh-url 'https://{DOH_SERVER_HERE}/dns-query'
 ```
 
 - Download this data as **JSON** or **DNS [Stamp](https://dnscrypt.info/stamps)** format: https://github.com/dohduuh/DNS-over-HTTPS/
