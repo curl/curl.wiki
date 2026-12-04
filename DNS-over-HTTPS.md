@@ -30,15 +30,16 @@ Please ensure that comments and status flags (`:heavy_check_mark:` or `:x:`) are
 - Working servers can be tested like this:
 
 ```
-> Resolve "icann.org" to the DoH server. This is a standard method.
-curl -v -H 'Accept: application/dns-message' 'https://{DOH_SERVER_HERE}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'
+> Resolve `icann.org` using the DoH server. This uses the standard DNS wire-format message.
+curl -v -H 'Accept: application/dns-message' \
+  'https://{DOH_SERVER_HERE}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'
 
-> Resolve "icann.org" to the DoH server. This Cloudflare-style JSON format is unofficial.
-> not all DoH servers accept this.
-curl -v -H 'Accept: application/dns-json' 'https://{DOH_SERVER_HERE}/dns-query?name=icann.org&type=A'
+> Resolve `icann.org` using the DoH server's JSON API. This format is unofficial, so not all DoH servers support it.
+curl -v -H 'Accept: application/dns-json' \
+  'https://{DOH_SERVER_HERE}/dns-query?name=icann.org&type=A'
 
-> Resolve "example.com" using the DoH, then send HEAD request
-curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query'--head https://example.com
+> Resolve `example.com` using DoH, then send a HEAD request.
+curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query' --head https://example.com
 ```
 
 - Download this data as **JSON** or **DNS [Stamp](https://dnscrypt.info/stamps)** format: https://github.com/dohduuh/DNS-over-HTTPS/
