@@ -66,6 +66,7 @@ curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query' --head https://example.com
 | [BeatQuantum](https://beatquantum.com/stamps) | https://beatquantum.com/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | No logging, unfiltered, DNSSEC validated, UK. Also support DoH3, DoT & DoQ. Classical, hybrid (X25519MLKEM768) and pure ML-KEM key exchange |
 |[Belnet](https://dns.belnet.be)|https://dns.belnet.be/dns-query| :x: | :x: | :heavy_check_mark: | |
 |[Ben Hocking](https://bmwhocking.com)|https://dns.bmwhocking.com/dns-query| :x: | :x: | :heavy_check_mark: | |
+| bezmezhau | https://dns.bezmezhau.com/dns-query | :x: | :x: | :heavy_check_mark: | |
 | [BITServices](https://www.bitservices.io/) | https://dns.bitservices.io/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking, use Cloudflare upstream, also support DoT & DoQ |
 | [Blue Shield Umbrella](https://blue-shield.at) | https://rfree1.blue-shield.at/dns-query<br>https://rfree2.blue-shield.at/dns-query | :x: | :x: | :heavy_check_mark: | Also support DoT |
 | brembeck.cloud | https://dns.brembeck.cloud/dns-query | :x: | :x: | :heavy_check_mark: | Block ads & porn, use AdGuard browsing security and parental control web service |
