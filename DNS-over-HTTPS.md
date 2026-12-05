@@ -126,6 +126,7 @@ curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query' --head https://example.com
 | **F** |  |  |  |  |  |
 | faked.org | https://dns.faked.org/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, support DoT & DoQ |
 | familiamv.net | https://dnsvps.familiamv.net/dns-query | :x: | :x: | :heavy_check_mark: | Adblocking, use Cloudflare upstream, support DoT |
+| fancyorg.at | https://dns.fancyorg.at/dns-query | :x: | :x: | :heavy_check_mark: | Block ads |
 | farshidhakimy.de | https://dns.farshidhakimy.de/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use AdGuard browsing security web service, support DoT |
 | [FDN](https://www.fdn.fr/) - French Data Network | https://ns0.fdn.fr/dns-query <br> https://ns1.fdn.fr/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | No log, no filter, DNSSEC, DoT … ([more informations in French](https://www.fdn.fr/ouverture-des-services-dot-doh/)) |
 | [Feroz](https://padlock.argh.in/2019/07/11/dns-over-https.html) | https://doh.li/dns-query | :x: | :x: | :heavy_check_mark: | Use Cloudflare upstream |
