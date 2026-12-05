@@ -116,6 +116,8 @@ curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query' --head https://example.com
 | doh.haus | https://doh.haus/dns-query | :x: | :x: | :heavy_check_mark: | |
 | doh.lv | https://doh.lv/dns-query | :x: | :x: | :heavy_check_mark: | |
 | [domreg.lt](https://domreg.lt) | https://doh.domreg.lt/dns-query | :x: | :x: | :heavy_check_mark: | Block porn & gambling, support DoT |
+| [dremaxx](https://dremaxx.de/en/dns-resolvers) | https://open.dns.dremaxx.com/dns-query | :x: | :heavy_check_mark: | :heavy_check_mark: | Non-filtering |
+| [dremaxx](https://dremaxx.de/en/dns-resolvers) No-Adult | https://family.dns.dremaxx.com/dns-query | :x: | :x: | :heavy_check_mark: | Adult content blocking |
 | dshubham.xyz | https://agh.dshubham.xyz/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, support DoT & DoQ |
 | [Dukun.de](https://dukun.de/) | https://dukun.de/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
 |[duröhre.de](https://xn--durhre-yxa.de)|https://xn--durhre-yxa.de/dns-query| :x: | :x: | :heavy_check_mark: | |
