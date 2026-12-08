@@ -6,21 +6,13 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 
 # Publicly available servers
 
-<details><summary> Meaning of columns</summary>
+<details><summary> Click here to know about table columns</summary>
 
 - `No Logging`: The server operator does not log clients' IP addresses or DNS queries. [Truncated IP addresses](https://00f.net/2025/10/27/ip-anonymization/) should not be considered anonymous.
-
 - `No Filter`: The service does not filter or block any domains. Resolvers enabling [DNS rebinding filter](https://github.com/DNSCrypt/dnscrypt-resolvers/issues/813) is considered filtering.
-
-- `DNSSEC`: The service validates DNSSEC signatures. Test this using:
-
-```
-dig +dnssec dnssec-failed.org A +noall +answer
-```
-
+- `DNSSEC`: The service validates DNSSEC signatures. Test this using: `dig +dnssec dnssec-failed.org A +noall +answer`
 
 Please ensure that comments and status flags (`:heavy_check_mark:` or `:x:`) are filled in accurately. Take a look at `AdGuard` section for example.
-
 
 - Working servers can be tested like this:
 
@@ -37,7 +29,7 @@ curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query' --head https://example.com
 
 </details>
 
-- Download this data as **JSON** or **DNS [Stamp](https://dnscrypt.info/stamps)** format: https://github.com/dohduuh/DNS-over-HTTPS/
+- [Download this data as JSON or DNS Stamp format](https://github.com/dohduuh/DNS-over-HTTPS/)
 
 | Name | DOH URL | No Logging? | No Filter? | DNSSEC? | Comment |
 |---|---|---|---|---|---|
