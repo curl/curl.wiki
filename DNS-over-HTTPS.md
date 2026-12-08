@@ -4,45 +4,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 
 - [RFC 8484 - DNS Queries over HTTPS (DoH)](https://www.rfc-editor.org/info/rfc8484/)
 
-
-Please note that if you add your DNS-over-HTTPS server to this wiki, it will be included in various blocklists.
-
-- https://github.com/hagezi/dns-blocklists#bypass : Encrypted DNS servers/IPs
-- https://github.com/dibdot/DoH-IP-blocklists : contains the domain names and the IPv4/IPv6 addresses of public DoH server
-
-
 # Publicly available servers
-
-- `No Logging`: The server operator does not log clients' IP addresses or DNS queries. [Truncated IP addresses](https://00f.net/2025/10/27/ip-anonymization/) should not be considered anonymous.
-
-- `No Filter`: The service does not filter or block any domains. Resolvers enabling [DNS rebinding filter](https://github.com/DNSCrypt/dnscrypt-resolvers/issues/813) is considered filtering.
-
-- `DNSSEC`: The service validates DNSSEC signatures. Test this using:
-
-```
-dig +dnssec dnssec-failed.org A +noall +answer
-```
-
-
-Please ensure that comments and status flags (`:heavy_check_mark:` or `:x:`) are filled in accurately. Take a look at `AdGuard` section for example.
-
-
-- Working servers can be tested like this:
-
-```
-> Resolve `icann.org` using the DoH server. This uses the standard DNS wire-format message.
-curl -v -H 'Accept: application/dns-message' \
-  'https://{DOH_SERVER_HERE}/dns-query?dns=AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ'
-
-> Resolve `icann.org` using the DoH server's JSON API. This format is unofficial, so not all DoH servers support it.
-curl -v -H 'Accept: application/dns-json' \
-  'https://{DOH_SERVER_HERE}/dns-query?name=icann.org&type=A'
-
-> Resolve `example.com` using DoH, then send a HEAD request.
-curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query' --head https://example.com
-```
-
-- Download this data as **JSON** or **DNS [Stamp](https://dnscrypt.info/stamps)** format: https://github.com/dohduuh/DNS-over-HTTPS/
 
 | Name | DOH URL | No Logging? | No Filter? | DNSSEC? | Comment |
 |---|---|---|---|---|---|
@@ -182,12 +144,11 @@ curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query' --head https://example.com
 | [mydns.network](https://mydns.network) Uncensored | https://freedom.mydns.network/dns-query | :x: | :heavy_check_mark: | :heavy_check_mark: | Public DoH server powered by Cloudflare Workers. Uniquely disguises your queries by relaying queries your behalf to upstream DoH servers with no IP address information. |
 | [MZJ Technology](https://mzjtechnology.com) | https://dns.mzjtechnology.com/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT |
 | **N** |  |  |  |  |  |
-| nashkan.net | https://ae-fuj-w-p-1.nashkan.net/dns-query<br>https://ae-fuj-w-p-2.nashkan.net/dns-query<br>https://ae-fuj-w-p-3.nashkan.net/dns-query<br>https://au-syd-w-f-1.nashkan.net/dns-query<br>https://gb-lon-w-p-2.nashkan.net/dns-query<br>https://ro-buc-w-p-1.nashkan.net/dns-query<br>https://sg-w-p-1.nashkan.net/dns-query<br>https://us-chi-w-p-1.nashkan.net/dns-query<br>https://us-nyc-w-p-1.nashkan.net/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream with malware filtering |
+| nashkan.net | https://ae-fuj-w-p-1.nashkan.net/dns-query<br>https://ae-fuj-w-p-2.nashkan.net/dns-query<br>https://ae-fuj-w-p-3.nashkan.net/dns-query<br>https://gb-lon-w-p-2.nashkan.net/dns-query<br>https://ro-buc-w-p-1.nashkan.net/dns-query<br>https://sg-w-p-1.nashkan.net/dns-query<br>https://us-nyc-w-p-1.nashkan.net/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream with malware filtering |
 | neeb.it | https://dns.neeb.it/dns-query | :x: | :x: | :heavy_check_mark: | Block ads, use Cloudflare upstream, support DoT |
 | [NextDNS](https://nextdns.io) | https://dns.nextdns.io | :x: | :heavy_check_mark: | :heavy_check_mark: | The first cloud-based private DNS service that gives you full control over what is allowed and what is blocked on the Internet. 300,000 domain resolution per month is free with non-filtering afterward until the end of the month. Granular dashboard, Each account can create multiple configurations, which can be used for multiple devices with prefixes to track activities on the dashboard. [Create a config ID](https://my.nextdns.io/start), support DoT & DoQ |
 | [Nick Slowinski](https://nick-slowinski.de) | https://dns.nick-slowinski.de/dns-query | :x: | :x: | :heavy_check_mark: | Block ads |
 | [Nicolas Dorriere](https://nicolas-dorriere.fr/dns/) | Dilution Upstreams <br> https://doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | _Dilution Upstreams_ <br> adguard home - dilution 10 upstreams - load-balancing mode - self-hosted in France - adblock (5 lists) - DNSSEC - no filter - no logging - cache - dns request ~90ms |
-| [NiYaWe](https://www.niyawe.de/) | https://doh.niyawe.de/dns-query | :x: | :x: | :heavy_check_mark: | Support DoT through `dot.niyawe.de` |
 | [Njalla](https://dns.njal.la/) | https://dns.njal.la/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | Non logging, based in Sweden |
 |novg.net|https://dns.novg.net/dns-query| :x: | :x: | :heavy_check_mark: | |
 | [null31](https://ibuki.cgnat.net) | https://ibuki.cgnat.net/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Based in Brazil / doh-server (nginx - unbound) / dot-server (unbound) / DNSSEC / QNAME minimization / Uncensored / no logging, no ECS, hosted on Oracle Cloud VPS by [null31](https://gitlab.com/null31/DoT-DoH-public-config), support DoT |
@@ -260,9 +221,6 @@ curl --doh-url 'https://{DOH_SERVER_HERE}/dns-query' --head https://example.com
 <!-- To Editors: please do not remove above end-of-table marker, thank you. -->
 
 ---
-
-<br>**: Cloudflare/ControlD upstream means Cloudflare/ControlD can see the queries' content and the DoH's IP, but usually not the client's IP unless the DoH server forwards it.<br>False positives or negatives from Cloudflare filtering can be reported through [Cloudflare Radar](https://radar.cloudflare.com/).<br>AdGuard's web service receives [hash prefixes](https://adguard.com/kb/general/browsing-security/#in-apps) of the requested domain.<br>[DoT](https://en.wikipedia.org/wiki/DNS_over_TLS) is the primary protocol for Android's [Private DNS](https://developers.google.com/speed/public-dns/docs/using#android_9_pie_or_higher).<br>[DoQ](https://datatracker.ietf.org/doc/html/rfc9250) send raw DNS query through QUIC stream, skipping HTTP overhead of DoH3
-
 
 # Supported in browsers and clients
 
