@@ -61,7 +61,7 @@ This is a fork initially done by OpenBSD developers.
 - offers a OpenSSL 1.1 like API
 - lacks support for ECH [[link]](https://github.com/libressl/portable/issues/546)
 - lacks support for TLSv1.3 session tickets/resumption [[link]](https://github.com/libressl/portable/issues/719) [[link]](https://github.com/curl/curl/issues/18031#issuecomment-3144406973) [[breaks FTPS]](https://github.com/curl/curl/discussions/18536)
-- lacks support for server certificates signed with ED25519 [[link]](https://github.com/libressl/portable/issues/821) [[link]](https://github.com/curl/curl-for-win/discussions/78)
+- lacks support for server certificates signed with ED25519 [[link]](https://github.com/libressl/portable/issues/821) [[link]](https://github.com/curl/curl-for-win/discussions/78) [update 2026-12: less of an issue with P-256 quasi-deprecated]
 - lacks support for `SSL_set0_wbio()` function [[link]](https://github.com/libressl/portable/issues/838)
 - only supports `SSLKEYLOGFILE` for TLS <= 1.2 [[link]](https://github.com/libressl/openbsd/issues/127) [[link]](https://marc.info/?l=libressl&m=158908819814107) [[link]](https://github.com/curl/curl/issues/18236) [[link]](https://github.com/curl/curl/issues/13672)
 - lacks ASM support for arm64
