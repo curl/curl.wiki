@@ -67,12 +67,9 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 | [adfreedns.org](https://dns.adfreedns.org/dns-query) | https://dns.adfreedns.org/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [adfreedns](https://adfreedns.top/dns-query) | https://adfreedns.top/dns-query | :x: | :x: | :heavy_check_mark: | adblocking. also support dot & doq |
 | [adghs.de](https://adghs.de/dns-query) | https://adghs.de/dns-query | :x: | :x: | :heavy_check_mark: |  |
-| [adguard uncensored](https://adguard-dns.io/en/public-dns.html) | https://unfiltered.adguard-dns.com/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | dnssec enabled and tls 1.3. also support dot & doq |
 | [adguard-home.de](https://adguard-home.de/dns-query) | https://adguard-home.de/dns-query | :x: | :x: | :heavy_check_mark: |  |
-| [adguard.com](https://dns-family.adguard.com/dns-query) family | https://dns-family.adguard.com/dns-query | :x: | :x: | :heavy_check_mark: |  |
-| [adguard.com](https://dns-unfiltered.adguard.com/dns-query) unfiltered | https://dns-unfiltered.adguard.com/dns-query | :x: | :x: | :heavy_check_mark: |  |
-| [adguard.com](https://dns.adguard.com/dns-query) | https://dns.adguard.com/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [adguard](https://adguard-dns.io/en/public-dns.html) | default: https://dns.adguard-dns.com/dns-query <br> family protection: https://family.adguard-dns.com/dns-query | :heavy_check_mark: | :x: | :heavy_check_mark: | default provides ad-blocking at dns level, while family protection adds adult site blocking. dnssec enabled and tls 1.3. also support dot & doq |
+| [adguard](https://adguard-dns.io/en/public-dns.html) uncensored | https://unfiltered.adguard-dns.com/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | dnssec enabled and tls 1.3. also support dot & doq |
 | [adguardaaron.com](https://adguardaaron.com/dns-query) | https://adguardaaron.com/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [adnull.com](https://dns.adnull.com/dns-query) | https://dns.adnull.com/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [advaitghaisas.in](https://y3suyx0cg2lewi2dmn.advaitghaisas.in/dns-query) | https://y3suyx0cg2lewi2dmn.advaitghaisas.in/dns-query | :x: | :x: | :heavy_check_mark: |  |
