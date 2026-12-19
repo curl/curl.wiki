@@ -393,7 +393,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 | [fdn](https://www.fdn.fr/) - french data network | https://ns0.fdn.fr/dns-query <br> https://ns1.fdn.fr/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | no log, no filter, dnssec, dot … ([more informations in french](https://www.fdn.fr/ouverture-des-services-dot-doh/)) |
 | [fengli.love](https://beacon.fengli.love/dns-query) | https://beacon.fengli.love/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [feroz](https://padlock.argh.in/2019/07/11/dns-over-https.html) | https://doh.li/dns-query | :x: | :x: | :heavy_check_mark: | use cloudflare upstream |
-| [ffmuc.net](https://ffmuc.net/wiki/doku.php?id=knb:dohdot_en) | https://doh.ffmuc.net/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | doh & dot server of freifunk münchen. no logging, no filter, dnssec, opennic, own recursion. more in our [wiki](https://ffmuc.net/wiki/doku.php?id=knb:dohdot_en) |
+| [Freie Netze München e.V.](https://ffmuc.net/wiki/doku.php?id=knb:dohdot_en) | https://doh.ffmuc.net/dns-query | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | doh & dot server of freifunk münchen. no logging, no filter, dnssec, opennic, own recursion. more in our [wiki](https://ffmuc.net/wiki/doku.php?id=knb:dohdot_en) |
 | [fizz.studio](https://dns.fizz.studio/dns-query) | https://dns.fizz.studio/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [fknw.de](https://resolve.fknw.de/dns-query) | https://resolve.fknw.de/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [flashstart.com](https://doh.flashstart.com/dns-query) | https://doh.flashstart.com/dns-query | :x: | :x: | :heavy_check_mark: |  |
