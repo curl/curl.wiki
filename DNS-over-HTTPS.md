@@ -558,7 +558,7 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 | [kawa.tf](https://dns.kawa.tf/dns-query) | https://dns.kawa.tf/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [kazhdom.ir](https://adgaurd.kazhdom.ir/dns-query) | https://adgaurd.kazhdom.ir/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [kebree.fr](https://dns.kebree.fr/dns-query) | https://dns.kebree.fr/dns-query | :x: | :x: | :heavy_check_mark: |  |
-| [kekew.info](https://doh.kekew.info/dns-query) | https://doh.kekew.info/dns-query | :x: | :x: | :heavy_check_mark: |  |
+| [Keke OpenNIC](https://doh.kekew.info/dns-query) | https://doh.kekew.info/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [kekew.racing](https://doh.kekew.racing/dns-query) | https://doh.kekew.racing/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [kempkens.org](https://dns.kempkens.org/dns-query) | https://dns.kempkens.org/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [kernel error](https://www.kernel-error.de/2026/01/03/bind-9-20-auf-freebsd-15-dns-over-tls-dot-und-dns-over-https-doh-sicher-konfigurieren/) | https://dns.kernel-error.de/dns-query | :x: | :x: | :heavy_check_mark: | dnssec-validating, support dot & doq, [privacy-policy](https://dns.kernel-error.de/privacy-en) |
