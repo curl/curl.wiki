@@ -795,7 +795,6 @@ DoH queries resolve over HTTPS for privacy, performance, and security. DoH also 
 | [porteii.com](https://dns.porteii.com/dns-query) | https://dns.porteii.com/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [porteii.com](https://dns2.porteii.com/dns-query) | https://dns2.porteii.com/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [ppppparas.top](https://adguard.ppppparas.top/dns-query) | https://adguard.ppppparas.top/dns-query | :x: | :x: | :heavy_check_mark: |  |
-| [practically unhackable](https://practicallyunhackable.com/dns) | https://dns.practicallyunhackable.com/dns-query | :x: | :x: | :heavy_check_mark: | also support dot |
 | [prajwolbikramadhikari.com.np](https://dns.prajwolbikramadhikari.com.np/dns-query) | https://dns.prajwolbikramadhikari.com.np/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [privacy-dns.pw](https://las-vegas.privacy-dns.pw/dns-query) | https://las-vegas.privacy-dns.pw/dns-query<br>https://luxembourg.privacy-dns.pw/dns-query<br>https://romania.privacy-dns.pw/dns-query<br>https://switzerland.privacy-dns.pw/dns-query | :x: | :x: | :heavy_check_mark: |  |
 | [privacy-dns.pw](https://united-arab-emirates.privacy-dns.pw/dns-query) | https://united-arab-emirates.privacy-dns.pw/dns-query | :x: | :x: | :heavy_check_mark: |  |
